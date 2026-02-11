@@ -1,0 +1,64 @@
+/* Color Palette and Variables */
+
+:root {
+  /* Primary Gradient */
+  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-start: #667eea;
+  --gradient-end: #764ba2;
+  
+  /* Background Colors */
+  --bg-white: #ffffff;
+  --bg-light-gray: #f8f9fa;
+  --bg-section: #f0f2f5;
+  
+  /* Text Colors */
+  --text-primary: #333333;
+  --text-secondary: #666666;
+  --text-tertiary: #999999;
+  --text-white: #ffffff;
+  --text-accent: #667eea;
+  
+  /* Border Colors */
+  --border-light: #e0e0e0;
+  --border-section: #e0e0e0;
+  
+  /* Opacity */
+  --opacity-hover: 0.9;
+  --opacity-secondary: 0.85;
+  
+  /* Message Colors */
+  --message-user-bg: #667eea;
+  --message-ai-bg: #e8eaed;
+  --message-user-text: #ffffff;
+  --message-ai-text: #333333;
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+  /* Background Colors */
+  --bg-white: #1e1e1e;
+  --bg-light-gray: #2d2d2d;
+  --bg-section: #252525;
+  
+  /* Text Colors */
+  --text-primary: #e0e0e0;
+  --text-secondary: #b0b0b0;
+  --text-tertiary: #808080;
+  --text-white: #ffffff;
+  --text-accent: #667eea;
+  
+  /* Border Colors */
+  --border-light: #404040;
+  --border-section: #404040;
+  
+  /* Opacity */
+  --opacity-hover: 0.95;
+  --opacity-secondary: 0.85;
+  
+  /* Message Colors */
+  --message-user-bg: #667eea;
+  --message-ai-bg: #2a2a2a;
+  --message-user-text: #ffffff;
+  --message-ai-text: #e0e0e0;
+}
+

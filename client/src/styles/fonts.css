@@ -1,0 +1,40 @@
+/* Typography Scale System */
+
+:root {
+  /* Font Size Scale */
+  --text-xs: 8px;
+  --text-sm: 10px;
+  --text-base: 11px;
+  --text-lg: 13px;
+  --text-xl: 15px;
+  --text-2xl: 17px;
+  --text-3xl: 21px;
+  --text-4xl: 24px;
+  --text-5xl: 30px;
+  
+  /* Semantic Font Sizes (using scale) */
+  
+  /* Resume */
+  --resume-main-heading: var(--text-5xl);
+  --resume-title: var(--text-2xl);
+  --resume-contact-info: var(--text-base);
+  --resume-section-header: var(--text-2xl);
+  --resume-item-title: var(--text-xl);
+  --resume-item-subtitle: var(--text-lg);
+  --resume-item-detail: var(--text-base);
+  --resume-item-description: var(--text-base);
+  --resume-skill-category: var(--text-lg);
+  --resume-skill-tag: var(--text-sm);
+  
+  /* Chat */
+  --chat-header-title: var(--text-3xl);
+  --chat-header-subtitle: var(--text-base);
+  --chat-message-text: var(--text-base);
+  --chat-input-text: var(--text-base);
+  --chat-button-text: var(--text-base);
+  
+  /* General Text */
+  --text-date: var(--text-lg);
+  --text-tech: var(--text-sm);
+  --text-list: var(--text-base);
+}
